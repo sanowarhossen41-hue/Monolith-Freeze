@@ -1,0 +1,10 @@
+-keep class io.github.muntashirakon.** { *; }
+-keep class org.conscrypt.** { *; }
+-keep class android.sun.** { *; }
+-keep class com.monolith.freeze.** { *; }
+-dontwarn io.github.muntashirakon.**
+-dontwarn org.conscrypt.**
+-dontwarn android.sun.**
+-dontwarn java.lang.invoke.**
+-dontwarn javax.naming.**
+-dontwarn org.ietf.jgss.**
